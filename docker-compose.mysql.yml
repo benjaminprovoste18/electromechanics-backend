@@ -1,0 +1,30 @@
+services:
+  ms-sucursales:
+    environment:
+      DB_URL: jdbc:mariadb://host.docker.internal:3306/emterreno
+      DB_USER: ${MYSQL_USER}
+      DB_PASSWORD: ${MYSQL_PASSWORD}
+      SPRING_DATASOURCE_DRIVER_CLASS_NAME: org.mariadb.jdbc.Driver
+      SPRING_JPA_DATABASE_PLATFORM: org.hibernate.dialect.MariaDBDialect
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  ms-ordenes:
+    environment:
+      DB_URL: jdbc:mariadb://host.docker.internal:3306/emterreno
+      DB_USER: ${MYSQL_USER}
+      DB_PASSWORD: ${MYSQL_PASSWORD}
+      SPRING_DATASOURCE_DRIVER_CLASS_NAME: org.mariadb.jdbc.Driver
+      SPRING_JPA_DATABASE_PLATFORM: org.hibernate.dialect.MariaDBDialect
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  ms-jornadas:
+    environment:
+      DB_URL: jdbc:mariadb://host.docker.internal:3306/emterreno
+      DB_USER: ${MYSQL_USER}
+      DB_PASSWORD: ${MYSQL_PASSWORD}
+      SPRING_DATASOURCE_DRIVER_CLASS_NAME: org.mariadb.jdbc.Driver
+      SPRING_JPA_DATABASE_PLATFORM: org.hibernate.dialect.MariaDBDialect
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
